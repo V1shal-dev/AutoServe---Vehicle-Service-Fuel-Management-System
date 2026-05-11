@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" version="3.1">
+  <display-name>vehicleServiceAndFuelStationManagement</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.jsp</welcome-file> 
+  </welcome-file-list>
+
+
+	<!-- error-code related error pages -->
+<error-page>
+   <error-code>404</error-code>
+   <location>/error.jsp</location>
+</error-page>
+
+
+<error-page>
+   <error-code>405</error-code>
+   <location>/error.jsp</location>
+</error-page>
+
+<!-- exception-type related error pages -->
+<error-page>
+   <exception-type>
+      javax.servlet.ServletException
+   </exception-type >
+   <location>/error.jsp</location>
+</error-page>
+
+<error-page>
+   <exception-type>java.io.IOException</exception-type >
+   <location>/error.jsp</location>
+</error-page>
+
+<error-page>
+   <exception-type>java.lang.Throwable</exception-type >
+   <location>/error.jsp</location>
+</error-page>
+
+<context-param>
+   <description>Relative path (inside the deployed webapp) used to store uploaded user images. Resolved at runtime via ServletContext.getRealPath().</description>
+   <param-name>file-upload</param-name>
+   <param-value>img/userImages/</param-value>
+</context-param>
+	
+
+
+	<servlet>
+		<servlet-name>LoginServlet</servlet-name>
+		<servlet-class>com.oop.servlet.LoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LoginServlet</servlet-name>
+		<url-pattern>/LoginServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>NewUserServlet</servlet-name>
+		<servlet-class>com.oop.servlet.NewUserServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>NewUserServlet</servlet-name>
+		<url-pattern>/NewUserServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdateUserServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UpdateUserServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateUserServlet</servlet-name>
+		<url-pattern>/UpdateUserServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>ErrorHandler</servlet-name>
+		<servlet-class>com.oop.servlet.ErrorHandler</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ErrorHandler</servlet-name>
+		<url-pattern>/ErrorHandler</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdateDashboardServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UpdateDashboardServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateDashboardServlet</servlet-name>
+		<url-pattern>/UpdateDashboardServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>LogoutServlet</servlet-name>
+		<servlet-class>com.oop.servlet.LogoutServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LogoutServlet</servlet-name>
+		<url-pattern>/LogoutServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdateUserDashboard</servlet-name>
+		<servlet-class>com.oop.servlet.UpdateUserDashboard</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateUserDashboard</servlet-name>
+		<url-pattern>/UpdateUserDashboard</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UploadPhotoServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UploadPhotoServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UploadPhotoServlet</servlet-name>
+		<url-pattern>/UploadPhotoServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>NewAdminServlet</servlet-name>
+		<servlet-class>com.oop.servlet.NewAdminServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>NewAdminServlet</servlet-name>
+		<url-pattern>/NewAdminServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>AdminLoginServlet</servlet-name>
+		<servlet-class>com.oop.servlet.AdminLoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminLoginServlet</servlet-name>
+		<url-pattern>/AdminLoginServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdateAdminServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UpdateAdminServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateAdminServlet</servlet-name>
+		<url-pattern>/UpdateAdminServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>NewMechServlet</servlet-name>
+		<servlet-class>com.oop.servlet.NewMechServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>NewMechServlet</servlet-name>
+		<url-pattern>/NewMechServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdateMechServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UpdateMechServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateMechServlet</servlet-name>
+		<url-pattern>/UpdateMechServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>SaveMechDetailsServlet</servlet-name>
+		<servlet-class>com.oop.servlet.SaveMechDetailsServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>SaveMechDetailsServlet</servlet-name>
+		<url-pattern>/SaveMechDetailsServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdatePaymentServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UpdatePaymentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdatePaymentServlet</servlet-name>
+		<url-pattern>/UpdatePaymentServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>PaymentServlet</servlet-name>
+		<servlet-class>com.oop.servlet.PaymentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>PaymentServlet</servlet-name>
+		<url-pattern>/PaymentServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>DeleteMechServlet</servlet-name>
+		<servlet-class>com.oop.servlet.DeleteMechServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>DeleteMechServlet</servlet-name>
+		<url-pattern>/DeleteMechServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UserDelServlet</servlet-name>
+		<servlet-class>com.oop.servlet.UserDelServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UserDelServlet</servlet-name>
+		<url-pattern>/UserDelServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>InquiryServlet</servlet-name>
+		<servlet-class>com.oop.servlet.InquiryServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>InquiryServlet</servlet-name>
+		<url-pattern>/InquiryServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>InquieryNavigateServlet</servlet-name>
+		<servlet-class>com.oop.servlet.InquieryNavigateServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>InquieryNavigateServlet</servlet-name>
+		<url-pattern>/InquieryNavigateServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>ReplyServlet</servlet-name>
+		<servlet-class>com.oop.servlet.ReplyServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ReplyServlet</servlet-name>
+		<url-pattern>/ReplyServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>FuelDisServlet</servlet-name>
+		<servlet-class>com.oop.servlet.FuelDisServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>FuelDisServlet</servlet-name>
+		<url-pattern>/FuelDisServlet</url-pattern>
+	</servlet-mapping>
+	
+
+	
+	
+	
+	
+
+</web-app>
